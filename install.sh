@@ -6,7 +6,7 @@ set -euo pipefail
 # Usage: curl -fsSL <URL>/install.sh | bash -s -- <YOUR_KEY>
 # ============================================================
 
-BASE_URL="https://raw.githubusercontent.com/PaleBlueDot-AI-Open/tokenrouter-tools/main"
+BASE_URL="https://raw.githubusercontent.com/PaleBlueDotAI-Dev/tokenrouter-tools/main"
 BINARY_NAME="tokenrouter_to_codex"
 
 # ---- helpers ----

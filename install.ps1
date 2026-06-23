@@ -14,7 +14,7 @@ function install {
         return
     }
 
-    $BaseUrl = "https://raw.githubusercontent.com/PaleBlueDot-AI-Open/tokenrouter-tools/main"
+    $BaseUrl = "https://raw.githubusercontent.com/PaleBlueDotAI-Dev/tokenrouter-tools/main"
     $BinaryName = "tokenrouter_to_codex.exe"
     $DownloadUrl = "$BaseUrl/$BinaryName"
 
